@@ -16,6 +16,14 @@ Dashboard demonstration:
 
 ---
 
+
+
+## Dashboard
+
+![SE7ENX KNX Dashboard](https://github.com/Ab40D/se7enx-knx-controller/blob/main/knx%20dashboard.png)
+
+The SE7ENX dashboard provides a web-based interface for monitoring and controlling the KNX smart room installation.
+
 ## Overview
 
 SE7ENX is a local KNX control platform developed as a practical Smart Building / Building Automation project.
